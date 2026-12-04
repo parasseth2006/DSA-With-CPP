@@ -20,7 +20,6 @@ class Teacher{
         return salary;
     }
 };
-
 int main(){
     Teacher t1; //constructor called
     t1.name = "Anuradha";
