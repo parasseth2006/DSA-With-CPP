@@ -6,7 +6,7 @@ class Parent{
         cout << "Parent class\n";
     }
 };
-class Child{
+class Child : public Parent{
     public:
     void show(){
         cout << "Child class\n";
