@@ -21,5 +21,6 @@ class Teacher{
 };
 int main(){
     Teacher t1("Paras", "CSDS", "C++", 25000); //constructor called
-    t1.getInfo();
+    Teacher t2(t1); //Copy Constructor
+    t2.getInfo();
 }
