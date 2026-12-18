@@ -2,7 +2,8 @@ class Solution {
   public:
     vector<int> dijkstra(vector<vector<vector<int>>> &adj, int src) {
         int n = adj.size();
-       priority_queue<pair<int,int>,
+        //Min Heap storing pair {distance, node}:
+        priority_queue<pair<int,int>,
                       vector<pair<int,int>>,
                       greater<pair<int,int>>> pq;
         vector<int>dist(n,1e9);
