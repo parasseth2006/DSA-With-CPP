@@ -12,7 +12,7 @@ class Solution {
         while(!pq.empty()){
             int dis = pq.top().first;
             int node = pq.top().second;
-            pq.pop();
+            pq.pop();  
             if(dis != dist[node]) continue;
             for(auto it: adj[node]){
                 int edgeWeight = it[1];
@@ -20,6 +20,7 @@ class Solution {
                 if(dis + edgeWeight < dist[adjNode]){
                     dist[adjNode] = dis + edgeWeight;
                     pq.push({dist[adjNode], adjNode});
+                    parent[adjNode] = node;
                 }
             }
             
